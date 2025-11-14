@@ -1,0 +1,352 @@
+[
+  {
+    "id": "1",
+    "name": "Classic White Sneakers",
+    "category": "Footwear",
+    "imageUrl": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500",
+    "embedding": []
+  },
+  {
+    "id": "2",
+    "name": "Leather Backpack",
+    "category": "Bags",
+    "imageUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500",
+    "embedding": []
+  },
+  {
+    "id": "3",
+    "name": "Minimalist Watch",
+    "category": "Accessories",
+    "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500",
+    "embedding": []
+  },
+  {
+    "id": "4",
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+    "embedding": []
+  },
+  {
+    "id": "5",
+    "name": "Coffee Maker",
+    "category": "Home",
+    "imageUrl": "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=500",
+    "embedding": []
+  },
+  {
+    "id": "6",
+    "name": "Running Shoes",
+    "category": "Footwear",
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",
+    "embedding": []
+  },
+  {
+    "id": "7",
+    "name": "Denim Jacket",
+    "category": "Clothing",
+    "imageUrl": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500",
+    "embedding": []
+  },
+  {
+    "id": "8",
+    "name": "Sunglasses",
+    "category": "Accessories",
+    "imageUrl": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500",
+    "embedding": []
+  },
+  {
+    "id": "9",
+    "name": "Laptop Stand",
+    "category": "Electronics",
+    "imageUrl": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500",
+    "embedding": []
+  },
+  {
+    "id": "10",
+    "name": "Yoga Mat",
+    "category": "Fitness",
+    "imageUrl": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=500",
+    "embedding": []
+  },
+  {
+    "id": "11",
+    "name": "Ceramic Mug",
+    "category": "Home",
+    "imageUrl": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=500",
+    "embedding": []
+  },
+  {
+    "id": "12",
+    "name": "Canvas Tote Bag",
+    "category": "Bags",
+    "imageUrl": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=500",
+    "embedding": []
+  },
+  {
+    "id": "13",
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "imageUrl": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500",
+    "embedding": []
+  },
+  {
+    "id": "14",
+    "name": "Black T-Shirt",
+    "category": "Clothing",
+    "imageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500",
+    "embedding": []
+  },
+  {
+    "id": "15",
+    "name": "Smartphone",
+    "category": "Electronics",
+    "imageUrl": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500",
+    "embedding": []
+  },
+  {
+    "id": "16",
+    "name": "Leather Wallet",
+    "category": "Accessories",
+    "imageUrl": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=500",
+    "embedding": []
+  },
+  {
+    "id": "17",
+    "name": "Water Bottle",
+    "category": "Fitness",
+    "imageUrl": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500",
+    "embedding": []
+  },
+  {
+    "id": "18",
+    "name": "Desk Lamp",
+    "category": "Home",
+    "imageUrl": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=500",
+    "embedding": []
+  },
+  {
+    "id": "19",
+    "name": "Baseball Cap",
+    "category": "Accessories",
+    "imageUrl": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500",
+    "embedding": []
+  },
+  {
+    "id": "20",
+    "name": "Hoodie",
+    "category": "Clothing",
+    "imageUrl": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500",
+    "embedding": []
+  },
+  {
+    "id": "21",
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "imageUrl": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=500",
+    "embedding": []
+  },
+  {
+    "id": "22",
+    "name": "Canvas Sneakers",
+    "category": "Footwear",
+    "imageUrl": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=500",
+    "embedding": []
+  },
+  {
+    "id": "23",
+    "name": "Backpack Laptop Bag",
+    "category": "Bags",
+    "imageUrl": "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?w=500",
+    "embedding": []
+  },
+  {
+    "id": "24",
+    "name": "Wristwatch",
+    "category": "Accessories",
+    "imageUrl": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=500",
+    "embedding": []
+  },
+  {
+    "id": "25",
+    "name": "Gym Duffle Bag",
+    "category": "Bags",
+    "imageUrl": "https://images.unsplash.com/photo-1491637639811-60e2756cc1c7?w=500",
+    "embedding": []
+  },
+  {
+    "id": "26",
+    "name": "Smart Watch",
+    "category": "Electronics",
+    "imageUrl": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=500",
+    "embedding": []
+  },
+  {
+    "id": "27",
+    "name": "White T-Shirt",
+    "category": "Clothing",
+    "imageUrl": "https://images.unsplash.com/photo-1622445275463-afa2ab738c34?w=500",
+    "embedding": []
+  },
+  {
+    "id": "28",
+    "name": "Hiking Boots",
+    "category": "Footwear",
+    "imageUrl": "https://images.unsplash.com/photo-1520639888713-7851133b1ed0?w=500",
+    "embedding": []
+  },
+  {
+    "id": "29",
+    "name": "Crossbody Bag",
+    "category": "Bags",
+    "imageUrl": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500",
+    "embedding": []
+  },
+  {
+    "id": "30",
+    "name": "Fitness Tracker",
+    "category": "Fitness",
+    "imageUrl": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=500",
+    "embedding": []
+  },
+  {
+    "id": "31",
+    "name": "Tablet",
+    "category": "Electronics",
+    "imageUrl": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=500",
+    "embedding": []
+  },
+  {
+    "id": "32",
+    "name": "Dress Shoes",
+    "category": "Footwear",
+    "imageUrl": "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=500",
+    "embedding": []
+  },
+  {
+    "id": "33",
+    "name": "Polo Shirt",
+    "category": "Clothing",
+    "imageUrl": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=500",
+    "embedding": []
+  },
+  {
+    "id": "34",
+    "name": "Camping Backpack",
+    "category": "Bags",
+    "imageUrl": "https://images.unsplash.com/photo-1622260614927-6c22ce1fd8a6?w=500",
+    "embedding": []
+  },
+  {
+    "id": "35",
+    "name": "Resistance Bands",
+    "category": "Fitness",
+    "imageUrl": "https://images.unsplash.com/photo-1598289431512-b97b0917affc?w=500",
+    "embedding": []
+  },
+  {
+    "id": "36",
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "imageUrl": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=500",
+    "embedding": []
+  },
+  {
+    "id": "37",
+    "name": "Jeans",
+    "category": "Clothing",
+    "imageUrl": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=500",
+    "embedding": []
+  },
+  {
+    "id": "38",
+    "name": "Scarf",
+    "category": "Accessories",
+    "imageUrl": "https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?w=500",
+    "embedding": []
+  },
+  {
+    "id": "39",
+    "name": "Sandals",
+    "category": "Footwear",
+    "imageUrl": "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=500",
+    "embedding": []
+  },
+  {
+    "id": "40",
+    "name": "Duffle Coat",
+    "category": "Clothing",
+    "imageUrl": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=500",
+    "embedding": []
+  },
+  {
+    "id": "41",
+    "name": "Earbuds",
+    "category": "Electronics",
+    "imageUrl": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500",
+    "embedding": []
+  },
+  {
+    "id": "42",
+    "name": "Travel Bag",
+    "category": "Bags",
+    "imageUrl": "https://images.unsplash.com/photo-1565026057447-bc90a3dceb87?w=500",
+    "embedding": []
+  },
+  {
+    "id": "43",
+    "name": "Sports Jersey",
+    "category": "Clothing",
+    "imageUrl": "https://images.unsplash.com/photo-1593032092785-ea3433a18c3f?w=500",
+    "embedding": []
+  },
+  {
+    "id": "44",
+    "name": "Sling Bag",
+    "category": "Bags",
+    "imageUrl": "https://images.unsplash.com/photo-1590739225025-e7bda4e7e5c1?w=500",
+    "embedding": []
+  },
+  {
+    "id": "45",
+    "name": "Swim Goggles",
+    "category": "Fitness",
+    "imageUrl": "https://images.unsplash.com/photo-1530447920184-b88c8872?w=500",
+    "embedding": []
+  },
+  {
+    "id": "46",
+    "name": "Web Camera",
+    "category": "Electronics",
+    "imageUrl": "https://images.unsplash.com/photo-1616587894289-86480e533129?w=500",
+    "embedding": []
+  },
+  {
+    "id": "47",
+    "name": "Belt",
+    "category": "Accessories",
+    "imageUrl": "https://images.unsplash.com/photo-1624222247344-700c0c5c7ae7?w=500",
+    "embedding": []
+  },
+  {
+    "id": "48",
+    "name": "Flip Flops",
+    "category": "Footwear",
+    "imageUrl": "https://images.unsplash.com/photo-1562903446-ae3a0cd3c78c?w=500",
+    "embedding": []
+  },
+  {
+    "id": "49",
+    "name": "Bomber Jacket",
+    "category": "Clothing",
+    "imageUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500",
+    "embedding": []
+  },
+  {
+    "id": "50",
+    "name": "USB Hub",
+    "category": "Electronics",
+    "imageUrl": "https://images.unsplash.com/photo-1625948515291-69613efd103f?w=500",
+    "embedding": []
+  }
+]

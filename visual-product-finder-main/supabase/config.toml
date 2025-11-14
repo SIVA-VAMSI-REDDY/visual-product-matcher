@@ -1,0 +1,4 @@
+project_id = "itftwnqzlugsaavwsacm"
+
+[functions.find-similar-products]
+verify_jwt = false
